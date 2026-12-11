@@ -18,6 +18,10 @@ public class LoginTest {
     private static String token;
     public static RequestSpecification reqSpec;
 
+    public static String getToken() {
+        return token;
+    }
+
     @BeforeAll
     public static void setup() {
         RestAssured.baseURI = "https://serverest.dev";
@@ -138,5 +142,4 @@ public class LoginTest {
             .statusCode(200);
     }
 }
-
 
